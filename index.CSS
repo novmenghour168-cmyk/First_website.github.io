@@ -1,0 +1,219 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* ========== Header ========== */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid gray;
+    background-image:linear-gradient(to right, blue, red);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+header .nav-title h3{
+    font-family: sans-serif;
+    font-size: 23px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: white;
+}
+header .nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+header .nav-menu li a{
+    text-decoration: none;
+    font-family: sans-serif;
+    color: white;
+    display: block;
+    transition: 0.3s;
+    border: 1px solid white;
+    padding: 3px;
+    border-radius: 4px;
+}
+header .nav-menu li a:hover{
+    transform: translatey(-10px);
+    color: white;
+    background-color: green;
+}
+header .nav-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+header .nav-icon .btn button{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    width: 70px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+header .nav-icon .btn button:hover{
+    outline: 1px solid black ;
+    background-color: white;
+    color: black;
+}
+header .nav-icon i{
+    cursor: pointer;
+}
+/* ========== Responsive ========== */
+@media (max-width:768px){
+    header .nav-icon{
+        display: none;
+    }
+}
+@media (max-width:576px){
+    header .nav-title{
+        display: none;
+    }
+    header{
+        justify-content: center;
+    }
+    main .image img{
+        height: 60%;
+        object-fit: cover;
+    }
+    main .image .btn button{
+        margin-bottom: 45px;
+    }
+}
+@media (max-width:1200px){
+    main .product .grid-box{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media (max-width:768px){
+    main .product .grid-box{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width:480px){
+    main .product .grid-box{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+/* ========== Body ========== */
+main .image{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+main .image img{
+    width: 60%;
+    height: 75%;
+    object-fit: cover;
+}
+main .image .btn button{
+    background-color: rgb(37, 175, 37);
+    color: black;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    width: 90px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+main .image .btn button:hover{
+    outline: 1px solid black ;
+    background-color: white;
+    color: black;
+}
+main .product {
+    font-family: sans-serif;
+
+}
+main .product .title .title-h h3{
+    font-size: 30px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+main .product .title .title-p p{
+    width: 50%;
+    margin: auto;
+    line-height: 20px;
+    text-align: center;
+}
+main .product .grid-box{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 50px 15px;
+}
+main .product .grid-box .box .box-image img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+main .product .grid-box .box .box-image img:hover{
+    transform: scale(1.1);
+}
+main .product .grid-box .box .box-image{
+    display: flex;
+    justify-content: center;
+}
+main .product .grid-box .box{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: transparent;
+}
+main .product .grid-box .box .box-title h3{
+    font-size: 25px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+main .product .grid-box .box .box-title p{
+    font-size: 17px;
+    padding-left: 10px;
+    padding-bottom: 17px;
+}
+main .product .grid-box .box .box-title .btn{
+    display: flex;
+    justify-content: center;
+}
+main .product .grid-box .box .box-title .btn button{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    width: 80%;
+    cursor: pointer;
+    margin-bottom: 10px; 
+    transition: 0.3s;
+}
+main .product .grid-box .box .box-title .btn button:hover{
+    background-color: white;
+    color: black;
+    outline: 1px solid black;
+}
+/* ========== Footer ========== */
+footer{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+}
